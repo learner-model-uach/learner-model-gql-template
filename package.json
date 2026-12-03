@@ -36,7 +36,7 @@
     "@types/node": "^24.19.4",
     "@types/react": "^17.0.94",
     "@types/react-dom": "^17.0.26",
-    "concurrently": "^10.0.6",
+    "concurrently": "^10.1.0",
     "eslint": "10.13.0",
     "eslint-config-next": "12.3.7",
     "open-cli": "^9.0.0",
